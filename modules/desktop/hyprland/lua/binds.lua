@@ -72,11 +72,12 @@ hl.bind(mainMod .. " + Return", hl.dsp.exec_cmd(term))
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(term))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + C", hl.dsp.exec_cmd(code_editor .. " --password-store=basic"))
-hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(term .. " -e ros2-base-attacher"))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd(editor))
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(browser .. " -P Work"))
 hl.bind(mainMod .. " + SHIFT + F", hl.dsp.exec_cmd(browser .. " -P Home"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("spotify"))
+hl.bind(mainMod .. " + SHIFT + D", hl.dsp.exec_cmd(term .. " -e ros2-base-attacher"))
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(term .. " -e ros2-jazzy-attacher"))
 
 
 hl.bind("CTRL + ALT + DELETE", hl.dsp.exec_cmd(term .. " -e btop"))

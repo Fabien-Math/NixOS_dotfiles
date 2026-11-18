@@ -109,7 +109,7 @@
 
             # Code Shortcuts
             attach_ros2_jazzy = "cd /home/fabien/thesis/codes/expe_docker/.devcontainer/ && docker compose exec bluerov-ros2-jazzy bash";
-            start_ros2_jazzy_container = "cd /home/fabien/thesis/codes/stonefish_sim/.devcontainer/ && docker compose up -d ros2-base && code && exit";
+            start_ros2_jazzy_container = "cd /home/fabien/thesis/codes/expe_docker/.devcontainer/ && docker compose up -d bluerov-ros2-jazzy && code && exit";
             attach_ros2_base = "cd /home/fabien/thesis/codes/stonefish_sim/.devcontainer/ && docker compose exec ros2-base bash";
             start_ros2_humble_container = "cd /home/fabien/thesis/codes/stonefish_sim/.devcontainer/ && docker compose up -d ros2-base && code && exit";
 
