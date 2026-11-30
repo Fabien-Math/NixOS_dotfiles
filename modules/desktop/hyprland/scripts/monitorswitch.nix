@@ -6,7 +6,7 @@ pkgs.writeShellScriptBin "monitorswitch" ''
   MON0="Chimei Innolux Corporation 0x1521"
   MON1="Lenovo Group Limited P24QD-40 VKVK5787"
   MON2="Lenovo Group Limited P24q-30 V90EZ1NZ"
-  MON3="Iiyama North America PL3484WQ 1251650400525"
+  MON3="iiyama Corporation PL3484WQ 1251650400525"
 
   get_connected() {
     hyprctl monitors -j | jq -r '.[] | .description // .name'

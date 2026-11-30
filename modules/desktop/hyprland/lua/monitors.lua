@@ -23,7 +23,7 @@ hl.monitor({
 
 -- Home screen
 hl.monitor({
-	output = "desc:Iiyama North America PL3484WQ 1251650400525",
+	output = "desc:iiyama Corporation PL3484WQ 1251650400525",
 	mode = "3440x1440@60.0",
 	position = "auto-center-left",
 	scale = 1.0,
