@@ -62,7 +62,7 @@
   display-filebrowser = "Files";
 
   # ---------- Misc setting ----------
-  terminal = "rofi-sensible-terminal";
+  terminal = "kitty";
   sort = false;
   threads = 0;
   click-to-exit = true;

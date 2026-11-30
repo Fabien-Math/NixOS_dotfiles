@@ -15,7 +15,7 @@ in
     # Image viewer
     qimgv
     # Bibliography tool
-    zotero
+    # zotero
     # Open source office suite like
     onlyoffice-desktopeditors
     # Media player

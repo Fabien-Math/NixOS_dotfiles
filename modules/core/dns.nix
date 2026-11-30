@@ -1,14 +1,11 @@
 { ... }:
 {
-  networking.firewall = {
-    allowedTCPPorts = [
-      53
-      5335
-    ];
-    allowedUDPPorts = [
-      53
-      5335
-    ];
+  networking = {
+    nameservers = [ "127.0.0.1" ]; # Explicitly configure system DNS
+    firewall = {
+      allowedTCPPorts = [ 53 ];
+      allowedUDPPorts = [ 53 ];
+    };
   };
   # Disable systemd dns resolver
   services.resolved = {
@@ -73,11 +70,11 @@
             name = ".";
             forward-tls-upstream = "yes";
             forward-addr = [
-              "9.9.9.9@853#dns.quad9.net"
-              "149.112.112.112@853#dns.quad9.net"
+              # "9.9.9.9@853#dns.quad9.net"
+              # "149.112.112.112@853#dns.quad9.net"
 
-              # "1.1.1.1@853#cloudflare-dns.com"
-              # "1.0.0.1@853#cloudflare-dns.com"
+              "1.1.1.1@853#cloudflare-dns.com"
+              "1.0.0.1@853#cloudflare-dns.com"
             ];
           }
         ];
@@ -85,8 +82,7 @@
     };
     adguardhome = {
       enable = true;
-      host = "127.0.0.1";
-      port = 3005;
+
       mutableSettings = true;
       openFirewall = true;
       settings = {
@@ -110,8 +106,8 @@
           bind_port = 53;
           upstream_dns = [ "127.0.0.1:5335" ];
           bootstrap_dns = [ "127.0.0.1:5335" ];
-          # upstream_dns = [ "9.9.9.9" ];
-          # bootstrap_dns = [ "9.9.9.9" ];
+          # upstream_dns = [ "1.1.1.1" ];
+          # bootstrap_dns = [ "1.1.1.1" ];
         };
         filtering = {
           protection_enabled = true;

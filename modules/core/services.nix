@@ -19,7 +19,7 @@
       enable = true;
       ports = [ 22 ];
       settings = {
-        PasswordAuthentication = true;
+        PasswordAuthentication = false;
         KbdInteractiveAuthentication = true;
         AllowUsers = null; # Allows all users by default. Can be [ "user1" "user2" ]
         UseDns = true;
@@ -36,7 +36,6 @@
       alsa.enable = true;
       alsa.support32Bit = true;
       pulse.enable = true;
-      jack.enable = true;
       # wireplumber = {
       #   enable = true;
       #   configPackages = [
