@@ -108,12 +108,13 @@
             dots = "cd ~/NixOS/";
 
             # Code Shortcuts
-            attach_ros2_base = "cd /home/fabien/thesis/codes/expe_docker/.devcontainer/ && docker compose exec bluerov-ros2-jazzy bash";
-            start_ros2_container = "cd /home/fabien/thesis/codes/expe_docker/.devcontainer/ && docker compose up -d bluerov-ros2-jazzy && code && exit";
+            attach_ros2_jazzy = "cd /home/fabien/thesis/codes/expe_docker/.devcontainer/ && docker compose exec bluerov-ros2-jazzy bash";
+            start_ros2_jazzy_container = "cd /home/fabien/thesis/codes/expe_docker/.devcontainer/ && docker compose up -d bluerov-ros2-jazzy && code && exit";
+            attach_ros2_base = "cd /home/fabien/thesis/codes/stonefish_sim/.devcontainer/ && docker compose exec ros2-base bash";
+            start_ros2_humble_container = "cd /home/fabien/thesis/codes/stonefish_sim/.devcontainer/ && docker compose up -d ros2-base && code && exit";
 
             gpush = "eval $(ssh-agent -s) && ssh-add ~/.ssh/git_key && git push";
-            stonefish_devcontainer = "cd /home/fabien/thesis/codes/stonefish_sim/.devcontainer/ && zeditor .";
-            stonefish_code = "cd /home/fabien/thesis/codes/stonefish_sim/stonefish_version/stonefish/ && zeditor .";
+            gpull = "eval $(ssh-agent -s) && ssh-add ~/.ssh/git_key && git pull";
             config_nixos = "zeditor ~/NixOS && exit";
             control_sim = "cd /home/fabien/thesis/codes/control_sim/ && nix develop . --command zeditor . && exit";
             ibvs_sim = "cd /home/fabien/thesis/codes/ibvs_sim/ && nix develop . --command zeditor . && exit";

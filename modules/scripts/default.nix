@@ -31,6 +31,7 @@ let
     # Add new scripts here as you create them
     (import ./rebuild-offline.nix scriptArgs)
     (import ./ros2-base-attacher.nix scriptArgs)
+    (import ./ros2-jazzy-attacher.nix scriptArgs)
   ];
 in
 {
