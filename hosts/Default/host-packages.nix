@@ -37,7 +37,7 @@ in
 
     # #####   Modeling   #####
     # blender
-    # orca-slicer
+    orca-slicer
 
     freecad
     # calculix-ccx
